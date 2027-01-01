@@ -1,8 +1,8 @@
 {
-  "as_of_hour": "2027-01-01T00:00:00Z",
+  "as_of_hour": "2027-01-01T08:00:00Z",
   "model_version": "untrained",
   "model_as_of": null,
-  "comparison_as_of": "2027-01-01T00:27:50Z",
+  "comparison_as_of": "2027-01-01T08:11:22Z",
   "coverage": null,
   "coverage_status": "pending_training",
   "data_status": "STALE",
